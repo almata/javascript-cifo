@@ -240,9 +240,7 @@ console.warn('⚠️ Només queda una camisa en estoc.');
 console.error("❌ No s'ha pogut processar el pagament.");
 ```
 
----
-
-## 🔎 Un número o un text?
+### 🔎 Un número o un text?
 
 ```js
 console.log(12 + 1); // 13
@@ -264,4 +262,4 @@ console.log(Number('12') + 1); // 13
 
 ---
 
-[Índex de sessions](../../README.md)
+[Índex de sessions](../../README.md) – [Sessió 02 →](02-git-github-tipus-variables.md)
